@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS Print | طرق الدفع</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+header{
+background:#6C2BD9;
+color:#fff;
+padding:25px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.container{
+max-width:700px;
+margin:30px auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+margin-bottom:20px;
+}
+
+.card h2{
+margin-bottom:20px;
+color:#6C2BD9;
+text-align:center;
+}
+
+.pay{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px;
+border-radius:15px;
+background:#f7f7f7;
+margin:12px 0;
+transition:.3s;
+cursor:pointer;
+font-size:20px;
+}
+
+.pay:hover{
+background:#6C2BD9;
+color:white;
+transform:scale(1.02);
+}
+
+button{
+width:100%;
+padding:16px;
+border:none;
+background:#25D366;
+color:white;
+font-size:20px;
+border-radius:15px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#1fa855;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+MS PRINT
+
+<br>
+
+<div style="font-size:18px;font-weight:normal">
+اختر طريقة الدفع المناسبة
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>طرق الدفع</h2>
+
+<div class="pay">
+💳 Visa / MasterCard
+</div>
+
+<div class="pay">
+📱 InstaPay
+</div>
+
+<div class="pay">
+💜 Vodafone Cash
+</div>
+
+<div class="pay">
+🟠 Orange Cash
+</div>
+
+<div class="pay">
+🔵 WE Pay
+</div>
+
+<div class="pay">
+🟢 Etisalat Cash
+</div>
+
+<div class="pay">
+🏦 تحويل بنكي
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>تأكيد الدفع</h2>
+
+<input type="text" placeholder="الاسم"
+style="width:100%;padding:15px;border-radius:12px;border:1px solid #ccc;margin-bottom:15px;">
+
+<input type="number" placeholder="المبلغ"
+style="width:100%;padding:15px;border-radius:12px;border:1px solid #ccc;">
+
+<button onclick="window.open('https://wa.me/2010XXXXXXXX')">
+إرسال إثبات الدفع عبر واتساب
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 MS PRINT
+
+</footer>
+
+</body>
+
+</html>
